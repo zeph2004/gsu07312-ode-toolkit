@@ -52,6 +52,7 @@ def main(argv: Sequence[str] | None = None) -> None:
         "5": f"Part E {dash} Run Automated Verification Suite",
         "6": "Quit",
     }
+    # Map menu choices to their corresponding module handlers.
     dispatch: dict[str, Callable[[], object]] = {
         "1": part_a.run_cli,
         "2": part_b.run_cli,
